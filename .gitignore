@@ -1,0 +1,22 @@
+# Rust
+/backend/target/
+/backend/**/*.rs.bk
+/backend/*.db
+/backend/*.db-shm
+/backend/*.db-wal
+/backend/data/
+/backend/uploads/
+/backend/.env
+
+# Node / PWA
+/pwa/node_modules/
+/pwa/dist/
+/pwa/.vite/
+/pwa/.env
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
